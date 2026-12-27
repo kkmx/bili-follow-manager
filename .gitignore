@@ -7,9 +7,16 @@ cookies.json
 followings.json
 analysis.json
 unfollow_state.json
+activity.json
+activity_report.xlsx
+activity_recommendations.json
 *.xlsx
 *.xls
 build/
 dist/
-*.spec
+release/
+backups/
+github_upload/
 .env
+private_runtime/
+review-artifacts/

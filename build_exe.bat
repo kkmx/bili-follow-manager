@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
-python -m pip install pyinstaller
-pyinstaller --onefile --windowed --name BiliFollowManager --add-data "partition_map.json;." bili_follow_manager_gui.py
-echo.
-echo 打包完成：dist\BiliFollowManager.exe
+setlocal
+cd /d "%~dp0"
+python build_release.py
+if errorlevel 1 exit /b 1
 pause
